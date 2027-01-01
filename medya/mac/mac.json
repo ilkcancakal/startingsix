@@ -1,0 +1,208 @@
+{
+ "note": "Seconds from the first frame of each clip. Calm area = fractions of the frame (x,y from top left). Every choice clip starts on exactly the loop's first frame.",
+ "fps": 30,
+ "clips": {
+  "bekle": {
+   "duration": 5.233,
+   "loop": true,
+   "cutPoints": [
+    0,
+    0.867,
+    1.733,
+    2.633,
+    3.5,
+    4.367
+   ],
+   "cutNote": "The ball is at the top of a bounce at each cutPoint, in the same pose as frame 0 of the choice clips. Cut hard at 0 (loop end); at 0.867 and 4.367 a 3 frame dissolve hides it; at the three in the middle the slow camera drift is at its widest, use a 5-6 frame dissolve.",
+   "calm": {
+    "landscape": {
+     "x": [
+      0.3,
+      1
+     ],
+     "y": [
+      0,
+      0.28
+     ]
+    },
+    "portrait": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.33
+     ]
+    }
+   }
+  },
+  "sert": {
+   "duration": 7.467,
+   "contact": 3.933,
+   "landing": 5.9,
+   "pointDecided": 5.9,
+   "scoredBy": "home",
+   "kind": "ace",
+   "slowMotion": [
+    2.9,
+    4.5
+   ],
+   "cuts": [
+    5.033,
+    6.3
+   ],
+   "calm": {
+    "landscape": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.15
+     ],
+     "note": "during the serve (2.0-4.9 s) the right half, y 0-.45, is dark ceiling; the ball is left of centre"
+    },
+    "portrait": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.15
+     ],
+     "note": "lower quarter is plain floor in the landing and joy shots"
+    }
+   }
+  },
+  "sert-aut": {
+   "duration": 7,
+   "contact": 3.933,
+   "netTouch": 5.467,
+   "pointDecided": 5.467,
+   "landing": 6,
+   "scoredBy": "away",
+   "kind": "serve into the net",
+   "slowMotion": [
+    2.9,
+    4.5
+   ],
+   "cuts": [
+    4.933,
+    6.133
+   ],
+   "calm": {
+    "landscape": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.15
+     ],
+     "note": "during the serve (2.0-4.9 s) the right half, y 0-.45, is dark ceiling; in the last shot the left 40 % holds no player"
+    },
+    "portrait": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.15
+     ],
+     "note": "in the net shot the lower fifth is plain floor"
+    }
+   }
+  },
+  "guvenli": {
+   "duration": 7.333,
+   "contact": null,
+   "contactNote": "The hit itself is NOT on screen: it happens inside the cut at 2.033 s. Use that cut as the serve moment.",
+   "pass": 2.767,
+   "spike": 4.433,
+   "block": 4.733,
+   "landing": 5.633,
+   "pointDecided": 5.633,
+   "scoredBy": "home",
+   "kind": "double block",
+   "slowMotion": [
+    4.2,
+    5.5
+   ],
+   "cuts": [
+    2.033,
+    3.267,
+    5.733
+   ],
+   "calm": {
+    "landscape": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.2
+     ],
+     "note": "block shot (3.267-5.7 s): the whole upper 40 % is dark ceiling, the ball crosses it left of centre"
+    },
+    "portrait": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.2
+     ],
+     "note": "block shot: upper 35 % is dark ceiling"
+    }
+   }
+  },
+  "hedef": {
+   "duration": 7.7,
+   "contact": 3.933,
+   "receive": 5.333,
+   "landing": 6.25,
+   "pointDecided": 6.25,
+   "scoredBy": "home",
+   "kind": "serve at a player, she passes it out of court",
+   "slowMotion": [
+    2.9,
+    4.5
+   ],
+   "cuts": [
+    4.967,
+    6.367
+   ],
+   "calm": {
+    "landscape": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.15
+     ],
+     "note": "during the serve (2.0-4.9 s) the right half, y 0-.45, is dark ceiling"
+    },
+    "portrait": {
+     "x": [
+      0,
+      1
+     ],
+     "y": [
+      0,
+      0.18
+     ],
+     "note": "in the receive shot the lower fifth is plain floor"
+    }
+   }
+  }
+ }
+}
